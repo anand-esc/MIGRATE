@@ -24,7 +24,6 @@ class FunctionAST:
     raw_code: str
     comments: List[str] = field(default_factory=list)
 
-
 @dataclass
 class ModuleAST:
     """Container holding module-level metadata and extracted functions."""
